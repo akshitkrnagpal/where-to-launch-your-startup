@@ -380,6 +380,13 @@ Use this directory to compare free and paid launch options, submission costs, an
       <td>Access to BetaList submission and automatic refund if rejected.</td>
       <td>No free tier; price and schedule are hidden until the final submission step.</td>
     </tr>
+    <tr>
+      <td><a href="https://www.findstack.com/products/add/new">Findstack</a></td>
+      <td>Free listing</td>
+      <td>Free</td>
+      <td>Free listing on a B2B software directory with reviews, pricing pages and side-by-side comparisons.</td>
+      <td>Free listings are reviewed before going live unless a Findstack badge is added; the free listing link is not dofollow.</td>
+    </tr>
   </tbody>
 </table>
 
