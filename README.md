@@ -380,6 +380,25 @@ Use this directory to compare free and paid launch options, submission costs, an
       <td>Access to BetaList submission and automatic refund if rejected.</td>
       <td>No free tier; price and schedule are hidden until the final submission step.</td>
     </tr>
+    <tr>
+      <td rowspan="3"><a href="https://codetrendy.com/pricing">CodeTrendy</a></td>
+      <td>Free listing</td>
+      <td>Free</td>
+      <td>Permanent listing with a nofollow link and no payment.</td>
+      <td>Needs an account, a CodeTrendy badge on your homepage, and a wait of at least 30 days.</td>
+    </tr>
+    <tr>
+      <td>Starter</td>
+      <td>$21 once</td>
+      <td>Instant publication, no badge, and a permanent dofollow link.</td>
+      <td>Category pin lasts seven days; no homepage placement.</td>
+    </tr>
+    <tr>
+      <td>Premium</td>
+      <td>$39 once</td>
+      <td>Starter benefits plus 30 days featured on the homepage.</td>
+      <td>Homepage placement ends after 30 days.</td>
+    </tr>
   </tbody>
 </table>
 
